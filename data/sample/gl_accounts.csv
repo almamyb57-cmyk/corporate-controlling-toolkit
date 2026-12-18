@@ -1,0 +1,11 @@
+gl_account,description,cost_nature,accrual_eligible
+641000,Salaries and wages,Personnel,False
+645000,Social security charges,Personnel,False
+613200,Office rent,Facilities,False
+622600,"Legal, audit and professional fees",External services,True
+622800,Consulting and advisory fees,External services,True
+623400,Events and sponsorship,Communication & events,True
+625100,Travel and accommodation,Travel,False
+618500,Training and conferences,Training,True
+651100,Software licences and subscriptions,IT & licences,True
+628100,Memberships and contributions,Other,False

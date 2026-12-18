@@ -1,0 +1,171 @@
+document_id,posting_date,period,cost_center,gl_account,vendor,description,source,request_id,amount
+DOC000007,2027-01-01,2027-01,CC110,613200,Immobiliere du Parc,Rent Q1 in advance,AP invoice,,600000.0
+DOC000129,2027-01-08,2027-01,CC400,618500,Campus Pro Formation,Invoice - Training session - 2027-01,AP invoice,ER-2027-0094,2970.74
+DOC000138,2027-01-13,2027-01,CC500,623400,Atlas Events,Invoice - Event services - 2027-01,AP invoice,ER-2027-0105,15185.89
+DOC000091,2027-01-14,2027-01,CC200,622600,Lexington & Ward LLP,Invoice - Professional fees - 2027-01,AP invoice,ER-2027-0028,24914.92
+DOC000140,2027-01-14,2027-01,CC500,622800,Halden Strategy,Invoice - Advisory services - 2027-01,AP invoice,ER-2027-0114,17524.0
+DOC000162,2027-01-15,2027-01,CC700,651100,Brightline Software,Invoice - Annual ERP & collaboration licence renewal,AP invoice,ER-2027-0157,1200000.0
+DOC000099,2027-01-16,2027-01,CC210,618500,Campus Pro Formation,Invoice - Training session - 2027-01,AP invoice,ER-2027-0048,9736.69
+DOC000142,2027-01-16,2027-01,CC500,622800,Corvus Partners,Invoice - Advisory services - 2027-01,AP invoice,ER-2027-0116,6119.44
+DOC000003,2027-01-18,2027-01,CC100,628100,Professional associations,Annual memberships 2027,AP invoice,,107100.0
+DOC000010,2027-01-18,2027-01,CC200,628100,Professional associations,Annual memberships 2027,AP invoice,,57120.0
+DOC000022,2027-01-18,2027-01,CC600,628100,Professional associations,Annual memberships 2027,AP invoice,,249900.0
+DOC000078,2027-01-18,2027-01,CC100,622800,Meridian Consulting,Invoice - Advisory services - 2027-01,AP invoice,ER-2027-0002,5193.8
+DOC000163,2027-01-18,2027-01,CC700,651100,Quantis Cloud,Invoice - Cloud subscriptions - 2027-01,AP invoice,ER-2027-0158,114333.33
+DOC000083,2027-01-20,2027-01,CC100,623400,Lumen Live Agency,Invoice - Event services - 2027-01,AP invoice,ER-2027-0013,1892.79
+DOC000093,2027-01-20,2027-01,CC200,622600,Valmont Avocats,Invoice - Professional fees - 2027-01,AP invoice,ER-2027-0030,33794.63
+DOC000141,2027-01-20,2027-01,CC500,622800,Meridian Consulting,Invoice - Advisory services - 2027-01,AP invoice,ER-2027-0115,36379.14
+DOC000124,2027-01-21,2027-01,CC400,622800,Corvus Partners,Invoice - Advisory services - 2027-01,AP invoice,ER-2027-0086,6384.33
+DOC000128,2027-01-21,2027-01,CC400,618500,Skillbridge Academy,Invoice - Training session - 2027-01,AP invoice,ER-2027-0093,76940.88
+DOC000156,2027-01-24,2027-01,CC700,622800,Clearview Advisory,Invoice - Advisory services - 2027-01,AP invoice,ER-2027-0141,40094.6
+DOC000104,2027-01-25,2027-01,CC300,622800,Corvus Partners,Invoice - Advisory services - 2027-01,AP invoice,ER-2027-0056,20257.3
+DOC000097,2027-01-26,2027-01,CC210,622800,Clearview Advisory,Invoice - Advisory services - 2027-01,AP invoice,ER-2027-0043,23506.82
+DOC000092,2027-01-27,2027-01,CC200,622600,Valmont Avocats,Invoice - Professional fees - 2027-01,AP invoice,ER-2027-0029,5767.57
+DOC000135,2027-01-27,2027-01,CC400,651100,Datavane Systems,Invoice - Software subscription - 2027-01,AP invoice,ER-2027-0100,28066.68
+DOC000085,2027-01-28,2027-01,CC110,622800,Clearview Advisory,Invoice - Advisory services - 2027-01,AP invoice,ER-2027-0019,66481.81
+DOC000105,2027-01-30,2027-01,CC300,622800,Corvus Partners,Invoice - Advisory services - 2027-01,AP invoice,ER-2027-0057,59399.29
+DOC000001,2027-01-31,2027-01,CC100,641000,Payroll,Payroll 2027-01,Payroll,,150044.26
+DOC000002,2027-01-31,2027-01,CC100,625100,Employee expense claims,Travel 2027-01,Expense report,,31949.08
+DOC000004,2027-01-31,2027-01,CC100,645000,Payroll,Social charges 2027-01,Payroll,,69275.61
+DOC000005,2027-01-31,2027-01,CC110,641000,Payroll,Payroll 2027-01,Payroll,,196135.86
+DOC000006,2027-01-31,2027-01,CC110,625100,Employee expense claims,Travel 2027-01,Expense report,,40240.54
+DOC000008,2027-01-31,2027-01,CC110,645000,Payroll,Social charges 2027-01,Payroll,,90493.39
+DOC000009,2027-01-31,2027-01,CC200,641000,Payroll,Payroll 2027-01,Payroll,,303839.57
+DOC000011,2027-01-31,2027-01,CC200,645000,Payroll,Social charges 2027-01,Payroll,,136723.85
+DOC000012,2027-01-31,2027-01,CC210,641000,Payroll,Payroll 2027-01,Payroll,,121831.58
+DOC000013,2027-01-31,2027-01,CC210,645000,Payroll,Social charges 2027-01,Payroll,,57067.59
+DOC000014,2027-01-31,2027-01,CC300,641000,Payroll,Payroll 2027-01,Payroll,,342315.17
+DOC000015,2027-01-31,2027-01,CC300,645000,Payroll,Social charges 2027-01,Payroll,,156342.97
+DOC000016,2027-01-31,2027-01,CC400,641000,Payroll,Payroll 2027-01,Payroll,,231119.9
+DOC000017,2027-01-31,2027-01,CC400,645000,Payroll,Social charges 2027-01,Payroll,,105048.96
+DOC000018,2027-01-31,2027-01,CC500,641000,Payroll,Payroll 2027-01,Payroll,,155852.18
+DOC000019,2027-01-31,2027-01,CC500,625100,Employee expense claims,Travel 2027-01,Expense report,,15947.02
+DOC000020,2027-01-31,2027-01,CC500,645000,Payroll,Social charges 2027-01,Payroll,,71609.72
+DOC000021,2027-01-31,2027-01,CC600,641000,Payroll,Payroll 2027-01,Payroll,,98576.65
+DOC000023,2027-01-31,2027-01,CC600,625100,Employee expense claims,Travel 2027-01,Expense report,,16826.07
+DOC000024,2027-01-31,2027-01,CC600,645000,Payroll,Social charges 2027-01,Payroll,,45449.94
+DOC000025,2027-01-31,2027-01,CC700,641000,Payroll,Payroll 2027-01,Payroll,,210590.39
+DOC000026,2027-01-31,2027-01,CC700,645000,Payroll,Social charges 2027-01,Payroll,,95390.64
+DOC000123,2027-01-31,2027-01,CC400,622800,Meridian Consulting,Invoice - Advisory services - 2027-01,AP invoice,ER-2027-0085,37484.65
+DOC000148,2027-01-31,2027-01,CC600,622800,Halden Strategy,Invoice - Advisory services - 2027-01,AP invoice,ER-2027-0128,36254.02
+DOC000094,2027-02-03,2027-02,CC200,618500,Skillbridge Academy,Invoice - Training session - 2027-01,AP invoice,ER-2027-0037,5491.88
+DOC000079,2027-02-04,2027-02,CC100,622800,Halden Strategy,Invoice - Advisory services - 2027-01,AP invoice,ER-2027-0003,1604.53
+DOC000122,2027-02-04,2027-02,CC400,622800,Clearview Advisory,Invoice - Advisory services - 2027-01,AP invoice,ER-2027-0084,1048.58
+DOC000086,2027-02-05,2027-02,CC110,622800,Clearview Advisory,Invoice - Advisory services - 2027-01,AP invoice,ER-2027-0020,36316.61
+DOC000101,2027-02-05,2027-02,CC210,651100,Quantis Cloud,Invoice - Software subscription - 2027-01,AP invoice,ER-2027-0053,14504.9
+DOC000115,2027-02-08,2027-02,CC300,651100,Quantis Cloud,Invoice - Software subscription - 2027-01,AP invoice,ER-2027-0071,19824.27
+DOC000151,2027-02-09,2027-02,CC700,651100,Brightline Software,Invoice - Software subscription - 2027-02,AP invoice,ER-2027-0132,15877.87
+DOC000100,2027-02-11,2027-02,CC210,618500,Skillbridge Academy,Invoice - Training session - 2027-02,AP invoice,ER-2027-0049,9611.27
+DOC000166,2027-02-11,2027-02,CC210,622800,Ethica Advisory,Compliance training design,AP invoice,,24500.0
+DOC000077,2027-02-12,2027-02,CC100,622800,Corvus Partners,Invoice - Advisory services - 2027-01,AP invoice,ER-2027-0001,44268.17
+DOC000125,2027-02-12,2027-02,CC400,622800,Halden Strategy,Invoice - Advisory services - 2027-02,AP invoice,ER-2027-0087,35620.47
+DOC000159,2027-02-12,2027-02,CC200,622600,Lexington & Ward LLP,Invoice - Litigation counsel - 2027-02,AP invoice,ER-2027-0153,175000.0
+DOC000169,2027-02-14,2027-02,CC999,625100,Employee expense claims,Travel - unmapped cost centre,Expense report,,4200.0
+DOC000118,2027-02-15,2027-02,CC300,651100,Brightline Software,Invoice - Software subscription - 2027-02,AP invoice,ER-2027-0074,47317.57
+DOC000155,2027-02-15,2027-02,CC700,622800,Halden Strategy,Invoice - Advisory services - 2027-01,AP invoice,ER-2027-0140,110025.64
+DOC000098,2027-02-16,2027-02,CC210,622800,Halden Strategy,Invoice - Advisory services - 2027-02,AP invoice,ER-2027-0044,27110.24
+DOC000149,2027-02-16,2027-02,CC600,622800,Clearview Advisory,Invoice - Advisory services - 2027-02,AP invoice,ER-2027-0129,35178.53
+DOC000152,2027-02-16,2027-02,CC700,651100,Datavane Systems,Invoice - Software subscription - 2027-02,AP invoice,ER-2027-0133,92818.47
+DOC000107,2027-02-20,2027-02,CC300,622800,Halden Strategy,Invoice - Advisory services - 2027-02,AP invoice,ER-2027-0059,28454.01
+DOC000165,2027-02-20,2027-02,CC500,622800,Clearview Advisory,Invoice - Brand agency - campaign refresh,AP invoice,ER-2027-0162,58000.0
+DOC000144,2027-02-21,2027-02,CC500,622800,Meridian Consulting,Invoice - Advisory services - 2027-02,AP invoice,ER-2027-0118,51499.59
+DOC000080,2027-02-24,2027-02,CC100,622800,Clearview Advisory,Invoice - Advisory services - 2027-02,AP invoice,ER-2027-0004,12176.35
+DOC000117,2027-02-25,2027-02,CC300,651100,Datavane Systems,Invoice - Software subscription - 2027-02,AP invoice,ER-2027-0073,468.05
+DOC000167,2027-02-25,2027-02,CC210,622800,Ethica Advisory,Compliance training design,AP invoice,,24500.0
+DOC000116,2027-02-26,2027-02,CC300,651100,Quantis Cloud,Invoice - Software subscription - 2027-01,AP invoice,ER-2027-0072,24567.82
+DOC000108,2027-02-27,2027-02,CC300,622800,Meridian Consulting,Invoice - Advisory services - 2027-02,AP invoice,ER-2027-0060,79971.07
+DOC000119,2027-02-27,2027-02,CC300,651100,Brightline Software,Invoice - Software subscription - 2027-02,AP invoice,ER-2027-0075,563.17
+DOC000170,2027-02-27,2027-03,CC600,625100,Employee expense claims,Travel - February claims,Expense report,,6800.0
+DOC000027,2027-02-28,2027-02,CC100,641000,Payroll,Payroll 2027-02,Payroll,,147153.26
+DOC000028,2027-02-28,2027-02,CC100,625100,Employee expense claims,Travel 2027-02,Expense report,,35636.05
+DOC000029,2027-02-28,2027-02,CC100,628100,Professional associations,Contributions 2027-02,AP invoice,,4090.91
+DOC000030,2027-02-28,2027-02,CC100,645000,Payroll,Social charges 2027-02,Payroll,,66797.83
+DOC000031,2027-02-28,2027-02,CC110,641000,Payroll,Payroll 2027-02,Payroll,,197950.49
+DOC000032,2027-02-28,2027-02,CC110,625100,Employee expense claims,Travel 2027-02,Expense report,,39496.73
+DOC000033,2027-02-28,2027-02,CC110,645000,Payroll,Social charges 2027-02,Payroll,,89450.63
+DOC000034,2027-02-28,2027-02,CC200,641000,Payroll,Payroll 2027-02,Payroll,,292756.2
+DOC000035,2027-02-28,2027-02,CC200,628100,Professional associations,Contributions 2027-02,AP invoice,,2181.82
+DOC000036,2027-02-28,2027-02,CC200,645000,Payroll,Social charges 2027-02,Payroll,,134905.66
+DOC000037,2027-02-28,2027-02,CC210,641000,Payroll,Payroll 2027-02,Payroll,,123041.55
+DOC000038,2027-02-28,2027-02,CC210,645000,Payroll,Social charges 2027-02,Payroll,,55399.59
+DOC000039,2027-02-28,2027-02,CC300,641000,Payroll,Payroll 2027-02,Payroll,,346046.61
+DOC000040,2027-02-28,2027-02,CC300,645000,Payroll,Social charges 2027-02,Payroll,,157648.84
+DOC000041,2027-02-28,2027-02,CC400,641000,Payroll,Payroll 2027-02,Payroll,,224705.56
+DOC000042,2027-02-28,2027-02,CC400,645000,Payroll,Social charges 2027-02,Payroll,,101915.22
+DOC000043,2027-02-28,2027-02,CC500,641000,Payroll,Payroll 2027-02,Payroll,,155400.07
+DOC000044,2027-02-28,2027-02,CC500,625100,Employee expense claims,Travel 2027-02,Expense report,,17386.25
+DOC000045,2027-02-28,2027-02,CC500,645000,Payroll,Social charges 2027-02,Payroll,,71139.47
+DOC000046,2027-02-28,2027-02,CC600,641000,Payroll,Payroll 2027-02,Payroll,,98132.04
+DOC000047,2027-02-28,2027-02,CC600,628100,Professional associations,Contributions 2027-02,AP invoice,,9545.45
+DOC000048,2027-02-28,2027-02,CC600,625100,Employee expense claims,Travel 2027-02,Expense report,,22523.11
+DOC000049,2027-02-28,2027-02,CC600,645000,Payroll,Social charges 2027-02,Payroll,,45639.66
+DOC000050,2027-02-28,2027-02,CC700,641000,Payroll,Payroll 2027-02,Payroll,,210315.85
+DOC000051,2027-02-28,2027-02,CC700,645000,Payroll,Social charges 2027-02,Payroll,,95785.99
+DOC000112,2027-03-04,2027-03,CC300,622600,Northgate Audit & Associes,Invoice - Professional fees - 2027-02,AP invoice,ER-2027-0068,134281.17
+DOC000157,2027-03-04,2027-03,CC700,622800,Meridian Consulting,Invoice - Advisory services - 2027-02,AP invoice,ER-2027-0142,95297.41
+DOC000081,2027-03-05,2027-03,CC100,622800,Halden Strategy,Invoice - Advisory services - 2027-02,AP invoice,ER-2027-0005,34816.13
+DOC000121,2027-03-06,2027-03,CC300,651100,Quantis Cloud,Invoice - Software subscription - 2027-03,AP invoice,ER-2027-0078,9333.6
+DOC000131,2027-03-06,2027-03,CC400,618500,Skillbridge Academy,Invoice - Training session - 2027-02,AP invoice,ER-2027-0096,10027.07
+DOC000089,2027-03-07,2027-03,CC110,622800,Meridian Consulting,Invoice - Advisory services - 2027-03,AP invoice,ER-2027-0023,28354.8
+DOC000102,2027-03-07,2027-03,CC210,651100,Datavane Systems,Invoice - Software subscription - 2027-02,AP invoice,ER-2027-0054,14735.42
+DOC000130,2027-03-07,2027-03,CC400,618500,Skillbridge Academy,Invoice - Training session - 2027-02,AP invoice,ER-2027-0095,62119.58
+DOC000158,2027-03-07,2027-03,CC700,622800,Corvus Partners,Invoice - Advisory services - 2027-02,AP invoice,ER-2027-0143,61373.98
+DOC000084,2027-03-08,2027-03,CC100,623400,Lumen Live Agency,Invoice - Event services - 2027-02,AP invoice,ER-2027-0014,1927.38
+DOC000106,2027-03-08,2027-03,CC300,622800,Meridian Consulting,Invoice - Advisory services - 2027-02,AP invoice,ER-2027-0058,9083.73
+DOC000110,2027-03-10,2027-03,CC300,622800,Corvus Partners,Invoice - Advisory services - 2027-03,AP invoice,ER-2027-0063,34296.44
+DOC000139,2027-03-10,2027-03,CC500,623400,Atlas Events,Invoice - Event services - 2027-02,AP invoice,ER-2027-0106,12837.58
+DOC000087,2027-03-12,2027-03,CC110,622800,Meridian Consulting,Invoice - Advisory services - 2027-02,AP invoice,ER-2027-0021,21344.67
+DOC000137,2027-03-12,2027-03,CC400,651100,Datavane Systems,Invoice - Software subscription - 2027-03,AP invoice,ER-2027-0102,27107.58
+DOC000095,2027-03-13,2027-03,CC200,618500,Campus Pro Formation,Invoice - Training session - 2027-02,AP invoice,ER-2027-0038,4942.79
+DOC000145,2027-03-13,2027-03,CC500,622800,Meridian Consulting,Invoice - Advisory services - 2027-02,AP invoice,ER-2027-0119,15425.94
+DOC000127,2027-03-14,2027-03,CC400,622800,Halden Strategy,Invoice - Advisory services - 2027-03,AP invoice,ER-2027-0089,43189.52
+DOC000136,2027-03-15,2027-03,CC400,651100,Quantis Cloud,Invoice - Software subscription - 2027-02,AP invoice,ER-2027-0101,27479.78
+DOC000147,2027-03-15,2027-03,CC500,622800,Meridian Consulting,Invoice - Advisory services - 2027-03,AP invoice,ER-2027-0122,4118.95
+DOC000082,2027-03-16,2027-03,CC100,622800,Halden Strategy,Invoice - Advisory services - 2027-03,AP invoice,ER-2027-0007,36291.16
+DOC000114,2027-03-16,2027-03,CC300,622600,Northgate Audit & Associes,Invoice - Professional fees - 2027-03,AP invoice,ER-2027-0070,136010.85
+DOC000154,2027-03-16,2027-03,CC700,651100,Datavane Systems,Invoice - Software subscription - 2027-03,AP invoice,ER-2027-0135,72129.44
+DOC000161,2027-03-16,2027-03,CC500,623400,Atlas Events,Invoice - Event venue deposit refund adj. / small events,AP invoice,ER-2027-0155,18400.0
+DOC000143,2027-03-17,2027-03,CC500,622800,Halden Strategy,Invoice - Advisory services - 2027-02,AP invoice,ER-2027-0117,6100.15
+DOC000134,2027-03-18,2027-03,CC400,618500,Campus Pro Formation,Invoice - Training session - 2027-03,AP invoice,ER-2027-0099,36688.37
+DOC000088,2027-03-19,2027-03,CC110,622800,Corvus Partners,Invoice - Advisory services - 2027-02,AP invoice,ER-2027-0022,66564.08
+DOC000168,2027-03-19,2027-03,CC110,622800,Halden Strategy,Strategy workshop facilitation,AP invoice,,32000.0
+DOC000109,2027-03-20,2027-03,CC300,622800,Corvus Partners,Invoice - Advisory services - 2027-03,AP invoice,ER-2027-0062,50141.73
+DOC000133,2027-03-20,2027-03,CC400,618500,Campus Pro Formation,Invoice - Training session - 2027-03,AP invoice,ER-2027-0098,15840.82
+DOC000153,2027-03-21,2027-03,CC700,651100,Datavane Systems,Invoice - Software subscription - 2027-03,AP invoice,ER-2027-0134,31768.83
+DOC000096,2027-03-22,2027-03,CC200,618500,Skillbridge Academy,Invoice - Training session - 2027-03,AP invoice,ER-2027-0039,4982.95
+DOC000103,2027-03-23,2027-03,CC210,651100,Quantis Cloud,Invoice - Software subscription - 2027-03,AP invoice,ER-2027-0055,15310.79
+DOC000126,2027-03-23,2027-03,CC400,622800,Corvus Partners,Invoice - Advisory services - 2027-03,AP invoice,ER-2027-0088,1702.96
+DOC000090,2027-03-24,2027-03,CC110,622800,Clearview Advisory,Invoice - Advisory services - 2027-03,AP invoice,ER-2027-0025,64960.91
+DOC000160,2027-03-24,2027-03,CC200,622600,Lexington & Ward LLP,Invoice - Litigation counsel - 2027-03,AP invoice,ER-2027-0154,260000.0
+DOC000111,2027-03-27,2027-03,CC300,622600,Northgate Audit & Associes,Invoice - Professional fees - 2027-02,AP invoice,ER-2027-0067,173770.1
+DOC000113,2027-03-27,2027-03,CC300,622600,Lexington & Ward LLP,Invoice - Professional fees - 2027-03,AP invoice,ER-2027-0069,137245.96
+DOC000146,2027-03-27,2027-03,CC500,622800,Meridian Consulting,Invoice - Advisory services - 2027-03,AP invoice,ER-2027-0121,19183.96
+DOC000120,2027-03-28,2027-03,CC300,651100,Datavane Systems,Invoice - Software subscription - 2027-03,AP invoice,ER-2027-0077,2372.02
+DOC000150,2027-03-28,2027-03,CC600,622800,Halden Strategy,Invoice - Advisory services - 2027-03,AP invoice,ER-2027-0130,32759.89
+DOC000164,2027-03-28,2027-03,CC400,622800,Corvus Partners,Invoice - Executive search - CFO Europe,AP invoice,ER-2027-0159,95000.0
+DOC000052,2027-03-31,2027-03,CC100,641000,Payroll,Payroll 2027-03,Payroll,,145629.46
+DOC000053,2027-03-31,2027-03,CC100,625100,Employee expense claims,Travel 2027-03,Expense report,,39838.04
+DOC000054,2027-03-31,2027-03,CC100,628100,Professional associations,Contributions 2027-03,AP invoice,,4090.91
+DOC000055,2027-03-31,2027-03,CC100,645000,Payroll,Social charges 2027-03,Payroll,,68760.51
+DOC000056,2027-03-31,2027-03,CC110,641000,Payroll,Payroll 2027-03,Payroll,,195472.22
+DOC000057,2027-03-31,2027-03,CC110,625100,Employee expense claims,Travel 2027-03,Expense report,,38931.44
+DOC000058,2027-03-31,2027-03,CC110,645000,Payroll,Social charges 2027-03,Payroll,,87699.61
+DOC000059,2027-03-31,2027-03,CC200,641000,Payroll,Payroll 2027-03,Payroll,,292025.42
+DOC000060,2027-03-31,2027-03,CC200,628100,Professional associations,Contributions 2027-03,AP invoice,,2181.82
+DOC000061,2027-03-31,2027-03,CC200,645000,Payroll,Social charges 2027-03,Payroll,,133870.6
+DOC000062,2027-03-31,2027-03,CC210,641000,Payroll,Payroll 2027-03,Payroll,,122198.3
+DOC000063,2027-03-31,2027-03,CC210,645000,Payroll,Social charges 2027-03,Payroll,,56282.55
+DOC000064,2027-03-31,2027-03,CC300,641000,Payroll,Payroll 2027-03,Payroll,,342487.25
+DOC000065,2027-03-31,2027-03,CC300,645000,Payroll,Social charges 2027-03,Payroll,,159979.06
+DOC000066,2027-03-31,2027-03,CC400,641000,Payroll,Payroll 2027-03,Payroll,,227490.51
+DOC000067,2027-03-31,2027-03,CC400,645000,Payroll,Social charges 2027-03,Payroll,,103641.85
+DOC000068,2027-03-31,2027-03,CC500,641000,Payroll,Payroll 2027-03,Payroll,,156163.48
+DOC000069,2027-03-31,2027-03,CC500,625100,Employee expense claims,Travel 2027-03,Expense report,,17077.23
+DOC000070,2027-03-31,2027-03,CC500,645000,Payroll,Social charges 2027-03,Payroll,,71666.48
+DOC000071,2027-03-31,2027-03,CC600,641000,Payroll,Payroll 2027-03,Payroll,,98260.18
+DOC000072,2027-03-31,2027-03,CC600,628100,Professional associations,Contributions 2027-03,AP invoice,,9545.45
+DOC000073,2027-03-31,2027-03,CC600,625100,Employee expense claims,Travel 2027-03,Expense report,,24049.22
+DOC000074,2027-03-31,2027-03,CC600,645000,Payroll,Social charges 2027-03,Payroll,,46072.09
+DOC000075,2027-03-31,2027-03,CC700,641000,Payroll,Payroll 2027-03,Payroll,,211355.64
+DOC000076,2027-03-31,2027-03,CC700,645000,Payroll,Social charges 2027-03,Payroll,,100513.19
+DOC000132,2027-03-31,2027-03,CC400,618500,Skillbridge Academy,Invoice - Training session - 2027-03,AP invoice,ER-2027-0097,25979.52

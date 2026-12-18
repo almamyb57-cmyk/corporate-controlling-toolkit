@@ -1,0 +1,10 @@
+cost_center,name,function
+CC100,Presidency Office,Presidency
+CC110,General Management Office,General Management
+CC200,Group Legal,Legal & Compliance
+CC210,Compliance & Ethics,Legal & Compliance
+CC300,Group Finance,Finance
+CC400,Human Resources,Human Resources
+CC500,Corporate Communications,Communications & Affairs
+CC600,Corporate Affairs & Public Policy,Communications & Affairs
+CC700,Corporate Digital & IT,Digital
